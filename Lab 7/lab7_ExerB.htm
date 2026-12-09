@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- 2. Fixed Vertical Side Navigation -->
+  <nav class="sidenav">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main content wrapper offset to the right of the side navigation -->
+  <div class="main-content">
+
+    <!-- 1. Transparent Image Text Banner -->
+    <header class="banner">
+      <img src="lando.png" alt="Students working out at KampusFit">
+      <div class="banner-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Stay Strong, Last Long</p>
+      </div>
+    </header>
+
+    <!-- Section: About the Club -->
+    <section id="about" class="section-box">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is a student-led fitness and wellness club open to all university students. 
+        Whether you are a beginner or an athlete, we offer weekly group workouts, outdoor runs, 
+        and nutrition workshops to help you stay active and healthy throughout the semester.
+      </p>
+    </section>
+
+    <!-- 3. Coach Profile Card Section -->
+    <section id="coach" class="section-box">
+      <h2>Meet Our Head Coach</h2>
+      <div class="profile-card">
+        <img src="mike.jpg" alt="Head Coach mikael Kamal " class="profile-	img">
+        <h3>Mikael Kamal</h3>
+        <p class="coach-title">Certified Personal Trainer &amp; world 	heavyweight boxing championship</p>
+        <p class="coach-desc">
+          Specializing in strength conditioning, HIIT, and injury prevention for student athletes.
+        </p>
+        <!-- At least three social media links -->
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+        </div>
+        <button type="button" class="contact-btn" id="contactCoach">Contact</button>
+      </div>
+    </section>
+
+    <!-- 4 & 5. Join Section: Progress Bar & Form on Image -->
+    <section id="join" class="section-box">
+      <h2>Join KampusFit Today</h2>
+
+      <!-- 5. Dynamic Form Completion Progress Bar -->
+      <div class="progress-wrapper">
+        <div class="progress-container">
+          <div class="progress-bar" id="progressBar">0%</div>
+        </div>
+        <p id="progressStatus" class="status-text"></p>
+      </div>
+
+      <!-- 4. Sign-up Form Placed Over a Background Image -->
+      <div class="form-bg-container">
+        <form id="signupForm" class="signup-form">
+          <h3>Membership Sign-Up</h3>
+
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" class="track-field" placeholder="Enter your name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" class="track-field" placeholder="Enter your email" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" class="track-field" placeholder="e.g. 012-3456789" required>
+
+          <label for="activity">Preferred Activity</label>
+          <select id="activity" name="activity" class="track-field" required>
+            <option value="">-- Select an activity --</option>
+            <option value="hiit">HIIT &amp; Cardio</option>
+            <option value="strength">Strength Training</option>
+            <option value="running">Campus Running Club</option>
+            <option value="yoga">Yoga &amp; Mobility</option>
+          </select>
+
+          <button type="submit" class="submit-btn">Submit Application</button>
+        </form>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Link to external JavaScript file -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
