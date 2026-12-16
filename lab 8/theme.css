@@ -1,0 +1,126 @@
+:root {
+  --bs-primary: #0f687a;
+  --bs-primary-rgb: 15, 104, 122;
+  --bs-body-font-family: 'DM Sans', sans-serif;
+  --brand-gold: #f5b427;
+  --brand-gold-hover: #e09f14;
+  --brand-teal-dark: #093d49;
+  --brand-sand: #faf5e8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+.bg-teal {
+  background-color: var(--bs-primary);
+}
+
+.bg-teal-dark {
+  background-color: var(--brand-teal-dark);
+}
+
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+.brand-logo {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 42%, var(--brand-gold) 42%, #0c4f5e 45%);
+  border: 2px solid var(--brand-gold);
+}
+
+.navbar .nav-link.active {
+  color: var(--brand-gold) !important;
+  border-bottom: 2px solid var(--brand-gold);
+}
+
+.btn-brand {
+  background-color: var(--brand-gold);
+  border-color: var(--brand-gold);
+  color: #1f2421;
+  font-weight: 700;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background-color: var(--brand-gold-hover);
+  border-color: var(--brand-gold-hover);
+  color: #1f2421;
+}
+
+.badge-gold {
+  background-color: var(--brand-gold);
+}
+
+.hero-slide {
+  height: 520px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(135deg, rgba(13, 108, 128, 0.92), rgba(8, 56, 68, 0.95));
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(135deg, rgba(18, 92, 108, 0.92), rgba(12, 48, 58, 0.95));
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(135deg, rgba(10, 78, 94, 0.92), rgba(6, 42, 52, 0.95));
+}
+
+.section-heading {
+  color: var(--brand-teal-dark);
+  position: relative;
+  padding-bottom: 0.6rem;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  background-color: var(--brand-gold);
+  margin-top: 0.5rem;
+}
+
+.section-heading.text-center::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.room-img {
+  height: 175px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-img-1 {
+  background: linear-gradient(135deg, #73b6c6, #1a6d80);
+}
+
+.room-img-2 {
+  background: linear-gradient(135deg, #d7a645, #2a6f7f);
+}
+
+.room-img-3 {
+  background: linear-gradient(135deg, #a6c4cc, #2b5966);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--brand-gold);
+}
